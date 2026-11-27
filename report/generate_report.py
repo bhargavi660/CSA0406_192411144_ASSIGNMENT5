@@ -82,7 +82,7 @@ sub.alignment = WD_ALIGN_PARAGRAPH.CENTER
 sub.add_run("\nCSA04 - Operating Systems\nAssignment 5 (CO5)\n\n")
 sub.add_run("Name: Bhargavi N\nDepartment: Information Technology, SIMATS Engineering\n")
 sub.add_run("Register number: 19241114\nFaculty: Dr. Jayasakthi Velmurugan\n")
-sub.add_run("GitHub Link: <PASTE-LINK-HERE>\n")
+sub.add_run("GitHub Link: https://github.com/bhargavi660/CSA0406_192411144_ASSIGNMENT5\n")
 
 doc.add_page_break()
 heading("Table of Contents", 1)

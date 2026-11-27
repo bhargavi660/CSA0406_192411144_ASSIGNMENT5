@@ -6,7 +6,7 @@
 - Course: CSA04 - Operating Systems, Assignment 5 (CO5)
 - Faculty: Dr. Jayasakthi Velmurugan
 - Repository name: `CSA0406-19241114-Assignment5`
-- GitHub Link: `<PASTE-LINK-HERE>`
+- GitHub Link: https://github.com/bhargavi660/CSA0406_192411144_ASSIGNMENT5
 
 ## Environment
 
