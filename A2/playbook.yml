@@ -1,0 +1,21 @@
+- name: Configure result portal server
+  hosts: portal
+  become: true
+  tasks:
+    - name: Install packages
+      apt:
+        name:
+          - nginx
+          - python3
+          - python3-pip
+        state: present
+        update_cache: true
+    - name: Install portal unit
+      copy:
+        src: ../B1/result-portal.service
+        dest: /etc/systemd/system/result-portal.service
+    - name: Enable portal
+      systemd:
+        name: result-portal
+        enabled: true
+        state: started
