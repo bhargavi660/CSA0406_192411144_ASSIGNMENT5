@@ -1,0 +1,9 @@
+        NS TYPE   NPROCS   PID USER     COMMAND
+4026531833 net         3   332 bhargavi bash A4/capture_containers.sh A4/outputs
+4026531834 time        3   332 bhargavi bash A4/capture_containers.sh A4/outputs
+4026531835 cgroup      3   332 bhargavi bash A4/capture_containers.sh A4/outputs
+4026531837 user        3   332 bhargavi bash A4/capture_containers.sh A4/outputs
+4026532614 ipc         3   332 bhargavi bash A4/capture_containers.sh A4/outputs
+4026532625 mnt         3   332 bhargavi bash A4/capture_containers.sh A4/outputs
+4026532626 uts         3   332 bhargavi bash A4/capture_containers.sh A4/outputs
+4026532627 pid         3   332 bhargavi bash A4/capture_containers.sh A4/outputs
