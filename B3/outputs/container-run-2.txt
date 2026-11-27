@@ -1,0 +1,1 @@
+{"label": "container", "url": "http://127.0.0.1:8000/health", "requests": 10000, "concurrency": 100, "elapsed_seconds": 47.77620730001945, "requests_per_second": 209.3092056722537, "success_count": 10000}

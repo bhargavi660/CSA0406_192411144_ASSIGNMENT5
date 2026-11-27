@@ -1,0 +1,1 @@
+{"label": "direct", "url": "http://127.0.0.1:8001/health", "requests": 10000, "concurrency": 100, "elapsed_seconds": 50.00201390002621, "requests_per_second": 199.99194472434553, "success_count": 10000}
