@@ -1,0 +1,1 @@
+0 * * * * /path/to/access_log_summary.sh >> /var/log/access_summary.log 2>&1

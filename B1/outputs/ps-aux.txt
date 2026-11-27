@@ -1,0 +1,68 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1 23.6  0.1  24256 15368 ?        Ss   13:55   0:01 /sbin/init
+root           2  0.2  0.0   3180  2212 ?        Sl   13:55   0:00 /init
+root           6  0.0  0.0   3180  2044 ?        Sl   13:55   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          46  6.9  0.2  42068 16780 ?        S<s  13:55   0:00 /usr/lib/systemd/systemd-journald
+systemd+      81  2.4  0.1  22540 14588 ?        Ss   13:55   0:00 /usr/lib/systemd/systemd-resolved
+root          88 11.0  0.1  35520 12444 ?        Ss   13:55   0:00 /usr/lib/systemd/systemd-udevd
+root         109  1.6  0.0   2888  2016 ?        Ss   13:55   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         110  0.5  0.0   4472  3088 ?        Ss   13:55   0:00 /usr/sbin/cron -f -P
+root         111  1.0  0.0  35368  7828 ?        S    13:55   0:00 (udev-worker)
+root         112  0.5  0.1  35368  8644 ?        S    13:55   0:00 (udev-worker)
+message+     113  2.7  0.0   8820  5376 ?        Ss   13:55   0:00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root         114  0.5  0.0  35368  7244 ?        S    13:55   0:00 (udev-worker)
+root         115  0.8  0.1  35368  8576 ?        S    13:55   0:00 (udev-worker)
+root         116  1.0  0.0  35368  7324 ?        S    13:55   0:00 (udev-worker)
+root         117  0.0  0.0  35368  7564 ?        S    13:55   0:00 (udev-worker)
+root         118  0.8  0.0  35368  7476 ?        S    13:55   0:00 (udev-worker)
+root         119  0.8  0.0  35368  7544 ?        S    13:55   0:00 (udev-worker)
+root         120  0.5  0.0  35368  7248 ?        S    13:55   0:00 (udev-worker)
+root         121  0.2  0.0  35368  7564 ?        S    13:55   0:00 (udev-worker)
+root         122  1.0  0.1  35368  8032 ?        S    13:55   0:00 (udev-worker)
+root         123  0.5  0.0  35368  7252 ?        S    13:55   0:00 (udev-worker)
+root         124  1.0  0.0  35368  7656 ?        S    13:55   0:00 (udev-worker)
+root         125  0.8  0.0  35368  7636 ?        S    13:55   0:00 (udev-worker)
+root         126  0.8  0.1  35804  8948 ?        S    13:55   0:00 (udev-worker)
+root         127  0.5  0.1  35368  8148 ?        S    13:55   0:00 (udev-worker)
+root         128  0.5  0.0  35368  7264 ?        S    13:55   0:00 (udev-worker)
+root         129  0.5  0.1  35368  7984 ?        S    13:55   0:00 (udev-worker)
+root         130  0.5  0.0  35368  7264 ?        S    13:55   0:00 (udev-worker)
+root         131  0.8  0.0  35368  7348 ?        S    13:55   0:00 (udev-worker)
+root         132  0.5  0.0  35368  7264 ?        S    13:55   0:00 (udev-worker)
+root         133  1.1  0.0  35368  7476 ?        S    13:55   0:00 (udev-worker)
+root         134  1.1  0.1  35804  8908 ?        S    13:55   0:00 (udev-worker)
+root         135  0.8  0.0  35368  7724 ?        S    13:55   0:00 (udev-worker)
+root         136  0.8  0.0  35368  7268 ?        S    13:55   0:00 (udev-worker)
+root         137  2.2  0.1  35368  8576 ?        S    13:55   0:00 (udev-worker)
+root         138  1.1  0.1  35368  8320 ?        S    13:55   0:00 (udev-worker)
+root         139  0.8  0.0  35368  7736 ?        S    13:55   0:00 (udev-worker)
+root         141  0.8  0.0  35368  7648 ?        S    13:55   0:00 (udev-worker)
+root         142  0.8  0.0  35368  7652 ?        S    13:55   0:00 (udev-worker)
+root         143  0.5  0.0  35368  7892 ?        S    13:55   0:00 (udev-worker)
+root         144  1.1  0.0  35368  7860 ?        S    13:55   0:00 (udev-worker)
+root         145  0.8  0.1  35368  8464 ?        S    13:55   0:00 (udev-worker)
+root         146  0.8  0.0  35368  7432 ?        S    13:55   0:00 (udev-worker)
+root         147  0.8  0.0  35368  7664 ?        S    13:55   0:00 (udev-worker)
+root         149  0.8  0.1  35368  8012 ?        S    13:55   0:00 (udev-worker)
+root         150  0.8  0.0  35368  7660 ?        S    13:55   0:00 (udev-worker)
+root         151  0.5  0.0  35368  7940 ?        S    13:55   0:00 (udev-worker)
+root         152  0.8  0.0  35368  7876 ?        S    13:55   0:00 (udev-worker)
+root         153  1.1  0.0  35368  7860 ?        S    13:55   0:00 (udev-worker)
+root         156  9.2  0.3  44092 29748 ?        Ss   13:55   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root         161  9.5  0.5 2181012 42652 ?       Ssl  13:55   0:00 /usr/lib/snapd/snapd
+root         162  3.1  0.1  18440  9448 ?        Ss   13:55   0:00 /usr/lib/systemd/systemd-logind
+root         164  3.9  0.1 1866288 15532 ?       Ssl  13:55   0:00 /usr/libexec/wsl-pro-service
+syslog       183  3.4  0.0 220548  5600 ?        Ssl  13:55   0:00 /usr/sbin/rsyslogd -n -iNONE
+root         200  0.2  0.0   5492  2792 tty1     Ss+  13:55   0:00 /usr/sbin/agetty --noreset --noclear --issue-file=/etc/issue:/etc/issue.d:/run/issue.d:/usr/lib/issue.d - linux
+root         205  8.5  0.4 123456 32580 ?        Ssl  13:55   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+_chrony      223  3.2  0.1  24248 11872 ?        S    13:55   0:00 /usr/sbin/chronyd -n -F 1 -x
+_chrony      235  0.0  0.0  12092  2468 ?        S    13:55   0:00 /usr/sbin/chronyd -n -F 1 -x
+root         279  2.2  0.0  16524  7544 ?        Ss   13:55   0:00 /usr/lib/systemd/systemd-timedated
+root         330  0.0  0.0   3188  1120 ?        Ss   13:55   0:00 /init
+root         331  0.0  0.0   3204  1192 ?        S    13:55   0:00 /init
+bhargavi     334  1.6  0.0   4948  3696 pts/0    Ss+  13:55   0:00 bash B1/capture_linux_metrics.sh B1/outputs
+root         335  2.2  0.0   8644  5576 ?        Ss   13:55   0:00 login -- bhargavi
+bhargavi     382 44.5  0.1  22320 13548 ?        Ss   13:55   0:00 /usr/lib/systemd/systemd --user
+bhargavi     384  0.0  0.0  22916  4132 ?        S    13:55   0:00 (sd-pam)
+bhargavi     411 35.7  0.0   6136  5508 pts/1    Ss+  13:55   0:00 -bash
+bhargavi     448  100  0.0   7160  4364 pts/0    R+   13:55   0:00 ps aux

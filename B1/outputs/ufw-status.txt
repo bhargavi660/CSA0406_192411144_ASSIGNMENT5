@@ -1,0 +1,1 @@
+bash: line 1: ufw: command not found
